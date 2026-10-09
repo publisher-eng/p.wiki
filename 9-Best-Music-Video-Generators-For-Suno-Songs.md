@@ -156,7 +156,7 @@
 <p><strong>Consistency &amp; Output:</strong>&nbsp;The Character Bible locks in the appearance, wardrobe, and expression style of your protagonist across the entire video. Dual-character support is included for duets. Crucially, freebeat outputs full-length videos up to 6 minutes (on Pro and above). It also delivers roughly 90% mouth-shape accuracy across 12+ optimized languages, mapping performances flawlessly to the vocals.</p>
 </li>
 <li>
-<p><strong>Control Modes:</strong>&nbsp;In Auto mode, you go from a pasted link to a finished, beat-synced video in approximately 5 minutes (1 step). Standard Studio mode auto-routes each shot to the best-fit model. Custom mode allows advanced users to pick from top-tier models per shot, including Seedance 2.5, Wan 2.7, and MiniMax H3 for video, or Nano Banana and GPT-Image 2 for image assets.</p>
+<p><strong>Control Modes:</strong>&nbsp;In Auto mode, you go from a pasted link to a finished, beat-synced video in approximately 5 minutes (1 step). Standard Studio mode auto-routes each shot to the best-fit model. Custom mode allows advanced users to pick from top-tier models per shot, including <a href="https://seadance.io/seedance2-5">Seedance 2.5</a>, Wan 2.7, and MiniMax H3 for video, or Nano Banana and GPT-Image 2 for image assets.</p>
 </li>
 </ul>
 <p>The platform's scale is backed by over 1 million creators across 150+ countries, with a milestone of 1 billion seconds of visualized content featured by Reuters in February 2026.</p>
